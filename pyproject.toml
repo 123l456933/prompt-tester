@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-tester"
+version = "0.1.0"
+description = "提示词批量实测工具：逐条调用大模型、按质量规则自动检查、生成报告 | Batch-test prompts against an LLM with automatic quality checks and reports."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "123l456933" }]
+keywords = ["prompt-engineering", "llm", "testing", "python"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Testing",
+]
+
+[project.scripts]
+prompt-tester = "prompt_tester.cli:main"
+
+[tool.setuptools]
+packages = ["prompt_tester"]

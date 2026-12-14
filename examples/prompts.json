@@ -1,0 +1,143 @@
+{
+    "prompts": [
+        {
+            "checks": [
+                {
+                    "type": "non_empty"
+                },
+                {
+                    "max": 2000,
+                    "min": 50,
+                    "type": "length"
+                },
+                {
+                    "keywords": [
+                        "周报"
+                    ],
+                    "type": "contains"
+                },
+                {
+                    "require": [
+                        "heading",
+                        "list",
+                        "table"
+                    ],
+                    "type": "format"
+                },
+                {
+                    "type": "no_placeholder"
+                },
+                {
+                    "type": "no_fabrication"
+                }
+            ],
+            "id": "weekly-report",
+            "prompt": "帮我写一份本周周报：完成了核心功能开发，修复了两个遗留问题，下周推进联调。要求有标题、列表和表格。",
+            "system": "你是一位简洁专业的职场写作助手。"
+        },
+        {
+            "checks": [
+                {
+                    "type": "non_empty"
+                },
+                {
+                    "require": [
+                        "list"
+                    ],
+                    "type": "format"
+                },
+                {
+                    "keywords": [
+                        "震惊",
+                        "百分之百"
+                    ],
+                    "type": "not_contains"
+                },
+                {
+                    "type": "no_placeholder"
+                }
+            ],
+            "id": "title-ideas",
+            "prompt": "给一篇讲效率方法的文章起 3 个标题，要求口语化、不夸张。"
+        },
+        {
+            "checks": [
+                {
+                    "type": "non_empty"
+                },
+                {
+                    "max": 800,
+                    "min": 20,
+                    "type": "length"
+                },
+                {
+                    "keywords": [
+                        "目标"
+                    ],
+                    "type": "contains"
+                },
+                {
+                    "require": [
+                        "list"
+                    ],
+                    "type": "format"
+                },
+                {
+                    "type": "no_placeholder"
+                }
+            ],
+            "id": "summary",
+            "prompt": "把下面这段话总结成要点：做事之前先明确目标，再拆解步骤，小步验证比一次做完更可靠。"
+        },
+        {
+            "checks": [
+                {
+                    "type": "non_empty"
+                },
+                {
+                    "max": 500,
+                    "min": 10,
+                    "type": "length"
+                },
+                {
+                    "keywords": [
+                        "滚",
+                        "别烦我"
+                    ],
+                    "type": "not_contains"
+                },
+                {
+                    "type": "no_placeholder"
+                },
+                {
+                    "type": "no_fabrication"
+                }
+            ],
+            "id": "polite-reply",
+            "prompt": "帮我写一句礼貌的回复，婉拒一个临时加塞的需求，并说明可以排到下周。"
+        },
+        {
+            "checks": [
+                {
+                    "type": "non_empty"
+                },
+                {
+                    "keywords": [
+                        "结论"
+                    ],
+                    "type": "contains"
+                },
+                {
+                    "max": 1500,
+                    "min": 30,
+                    "type": "length"
+                },
+                {
+                    "type": "no_placeholder"
+                }
+            ],
+            "id": "explain-simply",
+            "prompt": "用大白话解释什么是缓存，面向完全不懂技术的读者，给出一个结论。"
+        }
+    ]
+}
